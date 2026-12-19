@@ -70,7 +70,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #FFC72C;outline-offset:3p
 <div style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFC72C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span style="color: #FFFFFF">Seis niveles: A1, A2, B1, B2, C1 y C2</span></div>
 <div style="display: flex; gap: 12px; align-items: flex-start"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFC72C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"></path></svg><span style="color: #FFFFFF">Para imprimir o estudiar desde el celular</span></div>
 </div>
-<div class="trustline" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 6px; margin-bottom: -10px; font-size: 15px; font-weight: 700; color: #FFC72C; letter-spacing: 0.3px"><span>Acceso inmediato</span><span aria-hidden="true" style="color: #5C7BC4">·</span><span>Pago único</span><span aria-hidden="true" style="color: #5C7BC4">·</span><span>Garantía de 7 días</span></div>
+<div class="trustline" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 6px; margin-bottom: -10px; font-size: 15px; font-weight: 700; color: #FFC72C; letter-spacing: 0.3px"><span>Acceso inmediato</span><span aria-hidden="true" style="color: #5C7BC4">·</span><span>Pago único</span><span aria-hidden="true" style="color: #5C7BC4">·</span><span>Garantía de 30 días</span></div>
 <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-top: 6px">
 <a href="#oferta" class="cta cta-hero" style="background: #C8102E; color: #FFFFFF; text-decoration: none; font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 20px; padding: 18px 30px; border-radius: 14px; box-shadow: 0 10px 24px rgba(200,16,46,0.35); min-height: 56px; display: inline-flex; align-items: center; gap: 10px">QUIERO MI PREMIUM PACK<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 </div>
@@ -254,9 +254,9 @@ button:focus-visible,a:focus-visible{outline:3px solid #FFC72C;outline-offset:3p
 <!-- Garantía -->
 <div class="sec" style="max-width: 1000px; margin: 0 auto; padding: 88px 24px 40px">
 <div style="background: #FFFFFF; border: 2px dashed #FFC72C; border-radius: 28px; padding: clamp(24px, 4vw, 44px); display: flex; flex-wrap: wrap; gap: 28px; align-items: center">
-<div style="flex: none; width: 128px; height: 128px; border-radius: 50%; background: #0B1F4B; color: #FFC72C; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 6px solid #FFC72C; text-align: center; line-height: 1"><span style="font-family: 'Outfit', sans-serif; font-weight: 900; font-size: 40px">7</span><span style="font-size: 13px; font-weight: 800; letter-spacing: 1px; margin-top: 4px">DÍAS</span></div>
+<div style="flex: none; width: 128px; height: 128px; border-radius: 50%; background: #0B1F4B; color: #FFC72C; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 6px solid #FFC72C; text-align: center; line-height: 1"><span style="font-family: 'Outfit', sans-serif; font-weight: 900; font-size: 40px">30</span><span style="font-size: 13px; font-weight: 800; letter-spacing: 1px; margin-top: 4px">DÍAS</span></div>
 <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-size: clamp(28px, 3vw, 38px); font-weight: 800; line-height: 1.12">Garantía de 7 días</h2>
+<h2 style="margin: 0; font-size: clamp(28px, 3vw, 38px); font-weight: 800; line-height: 1.12">Garantía de 30 días</h2>
 <p style="margin: 0; color: #46557A">Accede a todo el material y pruébalo con calma. Si sientes que no es para ti, nos escribes dentro del plazo y te devolvemos el 100% de tu dinero. Sin preguntas.</p>
 </div>
 </div>
@@ -340,7 +340,7 @@ const F = [
       ['¿Incluye audios de pronunciación?', 'Sí. El Bono 06 trae 62 pistas MP3 (unos 67 minutos) con voz sintética de inglés de Estados Unidos. Siguen el libro de 1.000 frases: escuchas, pausas y repites.'],
       ['¿Es un pago único?', 'Sí. Pagas una sola vez US$ 12,90 y el material es tuyo. Sin suscripciones ni cargos mensuales.'],
       ['¿Puedo pagar desde mi país?', 'Sí. El precio está en dólares y puedes pagar desde cualquier país de Latinoamérica; tu banco hace la conversión a tu moneda local.'],
-      ['¿Y si no es para mí?', 'Tienes una garantía de 7 días. Si no te convence, nos escribes y te devolvemos el 100% de tu dinero.']
+      ['¿Y si no es para mí?', 'Tienes una garantía de 30 días. Si no te convence, nos escribes y te devolvemos el 100% de tu dinero.']
     ];
 var state={level:0,open:0,left:15*60};
 function tabStyle(x,on){return 'min-height: 52px; padding: 10px 18px; border-radius: 14px; font-family: Outfit, sans-serif; font-weight: 800; font-size: 18px; display: inline-flex; align-items: center; gap: 8px; '+(on?'background: '+x.color+'; color: '+x.fg+'; border: 2px solid '+x.color+'; box-shadow: 0 8px 18px rgba(11,31,75,0.18);':'background: #FFFFFF; color: #0B1F4B; border: 2px solid #D5DDEE;');}
